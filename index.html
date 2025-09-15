@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Portfolio - Développeur Web</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Bootstrap CSS -->
+    <link href="bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts pour les polices-->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top"><!--navigation ,s'etend sur les larges ecran, font sombre, en haut de la page -->
+        <div class="container">
+            <a class="navbar-brand" href="#">Mon Portfolio</a><!--logo bar de nav-->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"><!--bouton de basculement,, bascule la barre de navigation, defini l,element a basculer-->
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto"><!--aligne les liens a basculer a droiteee-->
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#accueil">Accueil</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#a-propos">À propos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#competences">Compétences</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#projets">Projets</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="accueil" class="hero">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-4 text-center">
+                    <!-- photo -->
+                    <img src="profil.jpg" alt="Ma photo de profil" class="profile-img rounded-circle">
+                </div>
+                <div class="col-lg-8 hero-text">
+                    <h1 class="display-4 fw-bold">Fondjo Fomo Audrey</h1><!--police de niveau4, poids de la police-->
+                    <p class="lead"> Jeune Étudiante en Informatique Passionnée du developpement web, de Data Science & Machine Learning.</p>
+                    <a href="#projets" class="btn btn-light btn-lg mt-3 me-2">Voir mes projets</a><!--bouton avec un font clair, de grande taille, marge droite poue espacer les bouton-->
+                    <a href="#contact" class="btn btn-outline-light btn-lg mt-3">Me contacter</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="a-propos" class="section py-5"> <!-- ,espacement vertical en haut en bas-->
+        <div class="container">
+            <h2 class="section-title">À propos de moi</h2>
+            <div class="about-content">
+                <div class="row">
+                    <div class="col-lg-6">
+                        <h3>Mon parcours</h3>
+                        <p>Je suis une jeune femme motivée et passionnée par la technologie.Mon rêve est de devenir Data Scientist ou Machine Learning Engineer, afin d’utiliser les données et l’intelligence artificielle pour résoudre des problèmes concrets et avoir un impact positif sur la société.</p>
+                        <p>Actuellement, je pratique du développement front-end avec HTML, CSS, Bootstrap et JavaScript, tout en explorant le langage Python et la gestion de bases de données MySQL.</p>
+                    </div>
+                    <div class="col-lg-6">
+                        <h3>Mes centres d'intérêt</h3>
+                        <p>En dehors du développement, je suis passionné par la musique, les voyages et la lecture. Je crois en l'apprentissage continu et je suis toujours à la recherche de nouvelles technologies et méthodologies à explorer.</p><br>
+                        <p>Je suis également intéressé par l'open source et j'aime contribuer à des projets communautaires quand j'en ai l'occasion.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="competences" class="section py-5 bg-light">
+        <div class="container">
+            <h2 class="section-title">Mes compétences</h2>
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="skill-item">
+                        <div class="skill-name">
+                            <span>HTML/CSS</span>
+                            <span>90%</span>
+                        </div>
+                        <div class="progress">
+                            <div class="progress-bar" role="progressbar" style="width: 90%" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-name">
+                            <span>Bootstrap</span>
+                            <span>85%</span>
+                        </div>
+                        <div class="progress">
+                            <div class="progress-bar" role="progressbar" style="width: 85%" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-name">
+                            <span>Grilles css</span>
+                            <span>95%</span>
+                        </div>
+                        <div class="progress">
+                            <div class="progress-bar" role="progressbar" style="width: 99%" aria-valuenow="99" aria-valuemin="0" aria-valuemax="100"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="skill-item">
+                        <div class="skill-name">
+                            <span>Python</span>
+                            <span>50%</span>
+                        </div>
+                        <div class="progress">
+                            <div class="progress-bar" role="progressbar" style="width: 60%" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-name">
+                            <span>MySQL</span>
+                            <span>65%</span>
+                        </div>
+                        <div class="progress">
+                            <div class="progress-bar" role="progressbar" style="width: 65%" aria-valuenow="65" aria-valuemin="0" aria-valuemax="100"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-name">
+                            <span>Triggers</span>
+                            <span>80%</span>
+                        </div>
+                        <div class="progress">
+                            <div class="progress-bar" role="progressbar" style="width: 80%" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projets" class="section py-5">
+        <div class="container">
+            <h2 class="section-title">Mes projets</h2>
+            <div class="row">
+                <!-- Project 1 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card project-card">
+                        <img src="https://placehold.co/600x400/4e54c8/FFFFFF?text=Portfolio+Web" class="card-img-top project-img" alt="Portfolio Web">
+                        <div class="card-body">
+                            <h5 class="card-title">Portfolio Web</h5>
+                            <p class="card-text">Création de mon site personnel avec HTML, CSS et Bootstrap. Design responsive avec animations modernes.</p>
+                            <div class="project-tags">
+                                <span class="project-tag">HTML</span>
+                                <span class="project-tag">CSS</span>
+                                <span class="project-tag">Bootstrap</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card project-card">
+                        <img src="https://placehold.co/600x400/8f94fb/FFFFFF?text=Python+Exercices" class="card-img-top project-img" alt="Découverte du Python">
+                        <div class="card-body">
+                            <h5 class="card-title">Découverte du Python</h5>
+                            <p class="card-text">Exercices simples pour apprendre les bases du langage Python. Algorithmes de tri, manipulation de données et scripts utilitaires.</p>
+                            <div class="project-tags">
+                                <span class="project-tag">Python</span>
+                                <span class="project-tag">Algorithmes</span>
+                                <span class="project-tag">Bases</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 3 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card project-card">
+                        <img src="https://placehold.co/600x400/ff6b6b/FFFFFF?text=Base+de+données" class="card-img-top project-img" alt="Base de données étudiants">
+                        <div class="card-body">
+                            <h5 class="card-title">Base de données étudiants</h5>
+                            <p class="card-text">Conception d'une base MySQL pour gérer étudiants, cours et inscriptions. Interface administrateur et requêtes complexes.</p>
+                            <div class="project-tags">
+                                <span class="project-tag">MySQL</span>
+                                <span class="project-tag">Database</span>
+                                <span class="project-tag">Design</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section py-5 bg-light">
+        <div class="container">
+            <h2 class="section-title">Contactez-moi</h2>
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <div class="contact-info">
+                        <div class="d-flex align-items-center mb-4 contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div>
+                                <h5>Email</h5>
+                                <p>fondjoaudrey0@gmail.com</p>
+                            </div>
+                        </div>
+                        <div class="d-flex align-items-center mb-4 contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div>
+                                <h5>Téléphone</h5>
+                                <p>+237 674 43 97 68 / +237 622 01 24 03</p>
+                            </div>
+                        </div>
+                        <div class="d-flex align-items-center contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div>
+                                <h5>Localisation</h5>
+                                <p>Douala, Cameroun</p>
+                            </div>
+                        </div>
+                        <hr class="my-4">
+                        <div class="text-center">
+                            <h5>Réseaux sociaux</h5>
+                            <div>
+                             <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                             <a href="#" class="social-icon"><i class="fab fa-github"></i></a>
+                             <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                             <a href="#" class="social-icon"><i class="fas fa-envelope"></i></a>
+                             </div>
+                        </div>
+                         <hr class="my-4">
+
+                          <div class="card p-4">
+                        <form>
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label for="name" class="form-label">Nom</label>
+                                    <input type="text" class="form-control" id="name" required>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label for="email" class="form-label">Email</label>
+                                    <input type="email" class="form-control" id="email" required>
+                                </div>
+                            </div>
+                            <div class="mb-3">
+                                <label for="subject" class="form-label">Sujet</label>
+                                <input type="text" class="form-control" id="subject" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="message" class="form-label">Message</label>
+                                <textarea class="form-control" id="message" rows="5" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary">Envoyer le message</button>
+                        </form>
+                    </div>
+                    </div>
+                </div>
+
+                
+
+            
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="text-center">
+        <div class="container">
+            <p>&copy; 2025 Fondjo Fomo Audrey. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <!-- Back to top button ou pour le bouton retour-->
+    <a href="#" class="back-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <!--lien cdn pour Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom JS -->
+    <script>
+        // Back to top button
+        const backToTopButton = document.querySelector('.back-to-top');//selectionne le boutton retour
+        
+        window.addEventListener('scroll', () => {// defilementa la fenetre
+            if (window.pageYOffset > 300) {
+                backToTopButton.classList.add('active');
+            } else {
+                backToTopButton.classList.remove('active');
+            }
+        });
+        
+        backToTopButton.addEventListener('click', (e) => {// lorsq le boton est cliquer il defile en douceur vers la fenetre
+            e.preventDefault();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+        
+        // Navbar background on scroll farriere plan
+        const navbar = document.querySelector('.navbar');//code htmlselectionne une barre de navigation dans le 
+        
+        window.addEventListener('scroll', () => {
+            if (window.pageYOffset > 50) {
+                navbar.style.padding = '10px 0';
+                navbar.style.boxShadow = '0 5px 15px rgba(0, 0, 0, 0.1)';
+            } else {
+                navbar.style.padding = '15px 0';
+                navbar.style.boxShadow = '0 2px 15px rgba(0, 0, 0, 0.1)';
+            }
+        });
+    </script>
+</body>
+</html>
